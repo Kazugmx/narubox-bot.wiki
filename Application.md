@@ -1,0 +1,1 @@
+TBD - manuals for register bot&channels
